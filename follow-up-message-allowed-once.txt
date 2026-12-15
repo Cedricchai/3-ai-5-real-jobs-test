@@ -1,0 +1,9 @@
+Only one follow-up message is allowed per job, word for word.
+
+If the AI stops before the end, gives a cut file, or says it will do it without doing it:
+
+Please finish the task completely, as asked in my first message, and give me the complete result.
+
+If the AI asks a question instead of working (this counts as the follow-up):
+
+Use your best judgement, state your assumptions, and complete the task now.

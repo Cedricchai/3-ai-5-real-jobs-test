@@ -1,0 +1,8 @@
+I am the new head of analytics at Quillmere Home & Garden Ltd, a UK company with about 150 employees. Attached are our sales for 2025 (one row per order line, about 20,000 rows) and the data dictionary. The board meets tomorrow morning.
+
+1. Build an interactive dashboard of our 2025 sales that I can open and use: net revenue, gross margin, by month, by channel, by region, by category, and our top customers.
+2. Give me the key numbers in one short table: net revenue 2025 in GBP, gross margin in GBP and in %, net revenue by channel, the best month, and the share of net revenue from our biggest customer.
+3. List every data quality problem you found in the file and what you did about each one.
+4. Recommend the three decisions the board should take, each backed by a number from the data.
+
+Work only from the attached files. Round money to the nearest pound.

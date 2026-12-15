@@ -1,0 +1,1 @@
+Attached is the brand guide for our new product. Build the launch page for the Ripple self-watering planter as one single HTML file (HTML, CSS and JavaScript in the same file), with the signature animation described in the guide. It must look great on a phone and on a laptop. Follow the brand guide exactly and use only the facts it gives. Give me the complete file.

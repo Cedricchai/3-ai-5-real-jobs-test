@@ -1,0 +1,9 @@
+request_id,employee_id,start_date,end_date,status
+LR-001,E10,2027-01-04,2027-01-08,approved
+LR-002,E05,2027-01-11,2027-01-17,approved
+LR-003,E12,2027-01-11,2027-01-12,rejected
+LR-004,E21,2027-01-18,2027-01-24,approved
+LR-005,E33,2027-01-25,2027-01-29,approved
+LR-006,E22,2027-01-25,2027-01-26,pending
+LR-007,E38,2027-01-08,2027-01-08,approved
+LR-008,E02,2027-01-27,2027-01-31,approved

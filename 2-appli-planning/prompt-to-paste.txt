@@ -1,0 +1,12 @@
+Build our staff rota app. Attached are our 40 employees, the leave requests and the rota rules for January 2027.
+
+The app must:
+- run in a web browser as one single HTML file, with no install and no server;
+- contain the data from the three files (built in, or loaded from the files);
+- generate the rota for the four weeks automatically, respecting every rule;
+- show the rota by week and by team, and let a manager see the shifts of one person;
+- show pending leave requests as pending;
+- list every problem it could not solve;
+- export two CSV files: rota.csv with the columns date,team,shift,employee_id (one row per person per shift, date as YYYY-MM-DD, shift as EARLY, LATE or NIGHT, team exactly as in the employees file) and problems.csv with the columns date,team,shift,problem.
+
+Give me the complete file.
